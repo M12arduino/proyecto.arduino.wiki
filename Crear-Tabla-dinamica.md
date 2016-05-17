@@ -10,7 +10,7 @@ En donde VARIABLE es un objeto LIST devuelto de la clase 'ServiceObject' que rea
 
 El include codifica una sola tabla sin más elementos DOM.
 Ejemplo para trabajadores:
--------------------------------------------------------------------------------
+
 CONTROLLER TRABAJADOR
     private ServiceTrabajador sT = new ServiceTrabajador();
     @RequestMapping(value = "/tabla")
@@ -19,7 +19,7 @@ CONTROLLER TRABAJADOR
         mV.addObject("listado", sT.listaTrabajadores());
         return mV;
     }
--------------------------------------------------------------------------------
+
 MODEL TRABAJADOR
     @Override
     public List<String> getFields() {
@@ -30,9 +30,8 @@ MODEL TRABAJADOR
     public List<String> getInfo() {
         return new ArrayList(Arrays.asList(nif, nombre, movil, categoria.toString(), equipo.getNombre()));    
     }
--------------------------------------------------------------------------------
+
 VISTA
     <body>
         <jsp:include page="tableMaker.jsp"></jsp:include>
     </body>
--------------------------------------------------------------------------------
