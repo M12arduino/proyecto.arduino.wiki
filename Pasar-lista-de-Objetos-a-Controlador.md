@@ -3,7 +3,7 @@ Por tanto, será necesario crear una clase ClasseForm con los parámetros que no
 
 Para enviar al controlador, no podemos pasar la lista de objetos, así que crearemos la clase formulario con una lista de strings que contenga un campo de referencia que usaremos luego en el controlador para recoger el objeto.
 
-public class EquipoForm {
+ public class EquipoForm {
     private long id_equipo;
     private String nombre;
     private List<String> nifs;
@@ -13,7 +13,7 @@ Al insertar un equipo, podemos buscar los trabajadores mediante la lista de nifs
 
     @RequestMapping("insertar")
     public ModelAndView insertarEquipo(EquipoForm eq){
-[...]
+ [...]
         for (String str : eq.getNifs()){         
             //Buscar trabajador segun datos del formulario
             treb = sT.buscaTrabajador(str);
@@ -22,4 +22,4 @@ Al insertar un equipo, podemos buscar los trabajadores mediante la lista de nifs
             //Actualizar Trabajador
             sT.actualizaTrabajdor(treb);
         }
-[...]
+ [...]
