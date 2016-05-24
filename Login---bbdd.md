@@ -137,20 +137,7 @@ Los usuarios, tanto los locales como los que ira a buscar a la BBDD mediante la 
 </authentication-manager>
 
 Por ultimo el formulario de login tiene este aspecto:
-<source>
-<%@page contentType="text/html" pageEncoding="UTF-8"%>
-<!DOCTYPE HTML>
-<html>
-<head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css" >
-    <title>Arduino Central Web</title>
-</head>
-<body>
-<div class="container">
-    <br /><br />
-    <div class="col-md-3"></div>
-    <div class="col-md-6">
+
         <form action="j_spring_security_check" method="POST" role="form" >
             <div class="form-group">
                 <label for="username">Usuario: </label>
@@ -163,9 +150,3 @@ Por ultimo el formulario de login tiene este aspecto:
             <br /><br />
             <input type="submit" class="btn btn-default btn-block" value="Iniciar sesión"/>
         </form>
-    </div>
-    <div class="col-md-3"></div>
-</div>
-</body>
-</html>
-</source>
