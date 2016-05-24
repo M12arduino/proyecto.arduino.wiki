@@ -98,7 +98,7 @@ security-app-context.xml
                 authorities-by-username-query="Select nombre, categoria from trabajador where nombre=?" />
         </authentication-provider>
     </authentication-manager>  
-/beans:beans>
+< /beans:beans>
 
 En este fichero se configuran varias cosas:
 
@@ -137,7 +137,7 @@ Los usuarios, tanto los locales como los que ira a buscar a la BBDD mediante la 
 </authentication-manager>
 
 Por ultimo el formulario de login tiene este aspecto:
-<pre>
+<source>
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE HTML>
 <html>
@@ -168,4 +168,4 @@ Por ultimo el formulario de login tiene este aspecto:
 </div>
 </body>
 </html>
-</pre>
+</source>
