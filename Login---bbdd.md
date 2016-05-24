@@ -97,9 +97,8 @@ security-app-context.xml
                 users-by-username-query="select nombre,password, COUNT(id_trab) from trabajador where nombre=? GROUP BY id_trab"
                 authorities-by-username-query="Select nombre, categoria from trabajador where nombre=?" />
         </authentication-provider>
-    </authentication-manager>
-    
-</beans:beans>
+    </authentication-manager>  
+<</beans:beans>
 
 En este fichero se configuran varias cosas:
 
