@@ -12,7 +12,7 @@ Al insertar un equipo, podemos buscar los trabajadores mediante la lista de nifs
 
 **Nota:** Si el tipado de objetos en la petición está mal realizado, el error que se obtiene es petición sintácticamente incorrecta.
 
-  `   @RequestMapping("insertar")public ModelAndView insertarEquipo(EquipoForm eq){
+     @RequestMapping("insertar")public ModelAndView insertarEquipo(EquipoForm eq){
 
  [...]
 
@@ -32,4 +32,4 @@ Al insertar un equipo, podemos buscar los trabajadores mediante la lista de nifs
 
          }
 
-  [...]`
+  [...]
