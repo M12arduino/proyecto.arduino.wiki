@@ -13,13 +13,23 @@ Al insertar un equipo, podemos buscar los trabajadores mediante la lista de nifs
 **Nota:** Si el tipado de objetos en la petición está mal realizado, el error que se obtiene es petición sintácticamente incorrecta.
 
   `   @RequestMapping("insertar")public ModelAndView insertarEquipo(EquipoForm eq){
+
  [...]
-         for (String str : eq.getNifs()){         
+
+         for (String str : eq.getNifs()){   
+      
              //Buscar trabajador segun datos del formulario
+
              treb = sT.buscaTrabajador(str);
+
              //Programacion defensiva
+
              res.addTrabajador(treb);
+
              //Actualizar Trabajador
+
              sT.actualizaTrabajdor(treb);
+
          }
+
   [...]`
