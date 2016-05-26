@@ -21,11 +21,18 @@ public ModelAndView formularioInicial() {
 }
 
 
-@RequestMapping(value = "/insertar")
-public ModelAndView addTrabajador(Trabajador trabajador) { 
-try{ 
-sT.insertarTrabajador(trabajador); 
-}catch(HibernateException he){
- System.out.println(he.getMessage()); 
-} 
-return new ModelAndView("welcome");
+ @RequestMapping(value = "/insertar")
+
+ public ModelAndView addTrabajador(Trabajador trabajador) { 
+
+ try{ 
+
+ sT.insertarTrabajador(trabajador); 
+
+ }catch(HibernateException he){
+
+  System.out.println(he.getMessage()); 
+
+ } 
+
+ return new ModelAndView("welcome");
