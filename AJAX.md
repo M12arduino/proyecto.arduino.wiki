@@ -1,5 +1,7 @@
 # Ajax
 
+Para la correcta interpretación de este contenido, es probable que se quiera ver el apartado JSON.
+
 Para Realizar una llamada Ajax, igual que en el caso de los formularios, a veces puede resultar útil crear una clase específica para realizar la petición, Un ejemplo puede ser robot, que tiene como clase embedded ubicación
 
  Public class RobotForm {
