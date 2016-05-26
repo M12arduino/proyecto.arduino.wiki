@@ -9,12 +9,23 @@ EJ:
 private ServiceTrabajador sT = new ServiceTrabajador();
 
 @RequestMapping("/alta")
+
 public ModelAndView formularioInicial() {
+
     ModelAndView mV = new ModelAndView("trabajadorAlta","command",new Trabajador());
+
     mV.addObject("categorias", CategoriaTrabajador.values());
+
     return mV;
+
 }
 
 
 @RequestMapping(value = "/insertar")
-public ModelAndView addTrabajador(Trabajador trabajador) { try{ sT.insertarTrabajador(trabajador); }catch(HibernateException he){ System.out.println(he.getMessage()); } return new ModelAndView("welcome");
+public ModelAndView addTrabajador(Trabajador trabajador) { 
+try{ 
+sT.insertarTrabajador(trabajador); 
+}catch(HibernateException he){
+ System.out.println(he.getMessage()); 
+} 
+return new ModelAndView("welcome");
